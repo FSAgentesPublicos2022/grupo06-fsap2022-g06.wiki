@@ -1,1 +1,0 @@
-18707 mauricio Zenere abandona el curso y el grupo
