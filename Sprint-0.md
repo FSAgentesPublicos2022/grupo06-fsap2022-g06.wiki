@@ -1,4 +1,4 @@
-Semana 16 al 20/05
+**Semana 16 al 20/05**
 
 Práctica y creación de Historias de usuario
 
@@ -9,7 +9,7 @@ Capacitación y prácica de HTML
 Carla asume el rol de Scrum Master del Sprint 0
 
 
-Semana 23 al 27/05
+**Semana 23 al 27/05**
 
 Scrum Planing 
 
@@ -20,7 +20,7 @@ Práctica e investigación en HTML y CSS
 Instalación de Git y NodeJS
 
 
-Semana 30/05 al 03/06 
+**Semana 30/05 al 03/06 **
 
 Se crea el nombre de la Billetera CLAG
 
