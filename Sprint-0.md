@@ -1,4 +1,5 @@
 Semana 16 al 20/05
+
 Práctica y creación de Historias de usuario
 
 Criterios de aceptación
@@ -6,6 +7,7 @@ Criterios de aceptación
 Capacitación y prácica de HTML
 
 Carla asume el rol de Scrum Master del Sprint 0
+
 
 Semana 23 al 27/05
 
