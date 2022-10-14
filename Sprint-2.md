@@ -4,7 +4,7 @@ Comienzo Sprint 2
 
 Nico asume el rol de Scrum Master
 
-Generación de documentación y trabajamos con angular en la nueva versión de la billetera virtial.
+Generación de documentación y trabajamos con angular en la nueva versión de la billetera virtual.
 
 **Semana 25/07 al 29/07**
 
